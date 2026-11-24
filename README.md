@@ -241,3 +241,7 @@ This project is developed for research purposes at UBC.
 ## Contact
 
 For questions about GEMMA data, visit: https://gemma.msl.ubc.ca/
+
+## Software environment
+
+Create the conda env with `conda env create -f envs/scanpyenv.yml`.
