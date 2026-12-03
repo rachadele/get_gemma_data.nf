@@ -245,3 +245,7 @@ For questions about GEMMA data, visit: https://gemma.msl.ubc.ca/
 ## Software environment
 
 Create the conda env with `conda env create -f envs/scanpyenv.yml`.
+
+## Paths
+
+We moved site-specific paths into `config/paths.env` (workspace and conda env directory). An environment variable with the same name overrides each value; Python reads them through `bin/repo_paths.py` and shell scripts through `config/load_paths.sh`. The pipeline took `--conda_envs` as a param, called its scripts from `$projectDir/bin`, and set the default `--gene_mapping` to `$projectDir/meta/gemma_genes.tsv`. The defaults point to the locations used so far, so runs from the main checkout behaved as before. Editing the two process scripts changed their task hashes, so `-resume` against an old work directory reruns them.

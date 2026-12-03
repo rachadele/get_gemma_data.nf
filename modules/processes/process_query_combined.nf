@@ -1,6 +1,6 @@
 
 process PROCESS_QUERY_COMBINED {
-    conda "/home/rschwartz/anaconda3/envs/scanpyenv"
+    conda "${params.conda_envs}/scanpyenv"
 	tag "$study_name"
     publishDir "${params.outdir}/h5ad/${study_name}", mode: 'copy'
 

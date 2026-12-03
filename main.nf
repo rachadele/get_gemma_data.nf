@@ -60,7 +60,7 @@ process downloadCelltypes {
 process getGemmaMeta {
    publishDir "${params.outdir}/metadata/${study_name}", mode: 'copy'
 
-    conda "/home/rschwartz/anaconda3/envs/scanpyenv"
+    conda "${params.conda_envs}/scanpyenv"
  
     input:
         tuple val(study_name), path(study_dir) 
@@ -72,7 +72,7 @@ process getGemmaMeta {
 
     """
 
-    python /space/grp/rschwartz/rschwartz/get_gemma_data.nf/bin/get_gemma_meta.py \\
+    python $projectDir/bin/get_gemma_meta.py \\
         --study_name ${study_name} \\
         --gemma_username ${params.GEMMA_USERNAME} \\
         --gemma_password ${params.GEMMA_PASSWORD} \\
@@ -113,7 +113,7 @@ process write_unique_cells {
 process standardizeMetadata {
     publishDir "${params.outdir}/metadata_standardized/${study_name}", mode: 'copy'
 
-    conda "/home/rschwartz/anaconda3/envs/scanpyenv"
+    conda "${params.conda_envs}/scanpyenv"
 
     input:
         tuple val(study_name), path(sample_meta)
