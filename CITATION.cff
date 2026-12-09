@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "get_gemma_data.nf: Nextflow pipeline that fetches single-cell data from Gemma"
+type: software
+authors:
+  - family-names: Schwartz
+    given-names: Rachel
+    affiliation: University of British Columbia
+  - family-names: Pavlidis
+    given-names: Paul
+    affiliation: University of British Columbia
+license: Apache-2.0
+repository-code: "https://github.com/rachadele/get_gemma_data.nf"

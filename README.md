@@ -249,3 +249,7 @@ Create the conda env with `conda env create -f envs/scanpyenv.yml`.
 ## Paths
 
 We moved site-specific paths into `config/paths.env` (workspace and conda env directory). An environment variable with the same name overrides each value; Python reads them through `bin/repo_paths.py` and shell scripts through `config/load_paths.sh`. The pipeline took `--conda_envs` as a param, called its scripts from `$projectDir/bin`, and set the default `--gene_mapping` to `$projectDir/meta/gemma_genes.tsv`. The defaults point to the locations used so far, so runs from the main checkout behaved as before. Editing the two process scripts changed their task hashes, so `-resume` against an old work directory reruns them.
+
+## Manuscript outputs, license and citation
+
+This pipeline drew no manuscript figure. It fetched the Gemma query datasets that annotation-benchmark and psychENCODE-reanalysis read. Nextflow reads conda environments from `CONDA_ENVS` (default `$HOME/anaconda3/envs`), so create each env from `envs/` under that directory with the name the configs use. The code is released under the Apache License 2.0 (`LICENSE`); cite it with `CITATION.cff`.
