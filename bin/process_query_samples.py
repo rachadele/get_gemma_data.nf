@@ -10,6 +10,7 @@ import anndata as ad
 import cellxgene_census
 from scipy.sparse import csr_matrix
 import warnings
+import repo_paths
 import cellxgene_census
 import cellxgene_census.experimental
 import scvi
@@ -24,10 +25,10 @@ import numpy as np
 
 def parse_arguments():
   parser = argparse.ArgumentParser()
-  parser.add_argument("--query_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051970_GSM7887408")
-  parser.add_argument("--cell_meta_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.2.celltypes.tsv")
-  parser.add_argument("--sample_meta_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata/GSE247339.2/mus_musculus/GSE247339.2_sample_meta.tsv")
-  parser.add_argument('--gene_mapping', type=str, default="/space/grp/rschwartz/rschwartz/annotation-benchmark/assets/gemma_genes.tsv", help='Path to the gene mapping file')  
+  parser.add_argument("--query_path", type=str, default=f"{repo_paths.REPO_ROOT}/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051970_GSM7887408")
+  parser.add_argument("--cell_meta_path", type=str, default=f"{repo_paths.REPO_ROOT}/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.2.celltypes.tsv")
+  parser.add_argument("--sample_meta_path", type=str, default=f"{repo_paths.REPO_ROOT}/study_names_mouse.txt_author_true_process_samples_true/metadata/GSE247339.2/mus_musculus/GSE247339.2_sample_meta.tsv")
+  parser.add_argument('--gene_mapping', type=str, default=f"{repo_paths.get('WORKSPACE')}/annotation-benchmark/assets/gemma_genes.tsv", help='Path to the gene mapping file')  
   parser.add_argument("--query_name", type=str, default="1051970_GSM7887408", help="Name of the study for output files")
   parser.add_argument("--study_name", type=str, default="GSE247339.2", help="Name of the study for output files")
   if __name__ == "__main__":

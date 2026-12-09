@@ -10,6 +10,7 @@ import anndata as ad
 import cellxgene_census
 from scipy.sparse import csr_matrix
 import warnings
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 import cellxgene_census
 import cellxgene_census.experimental
 import scvi
@@ -25,10 +26,10 @@ import warnings
 
 def parse_arguments():
   parser = argparse.ArgumentParser()
-  parser.add_argument("--study_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952")
-  parser.add_argument("--cell_meta_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952.celltypes.tsv")
-  parser.add_argument("--sample_meta_path", type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952_sample_meta.tsv")
-  parser.add_argument('--gene_mapping', type=str, default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/meta/gemma_genes.tsv", help='Path to the gene mapping file')  
+  parser.add_argument("--study_path", type=str, default=f"{REPO_ROOT}/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952")
+  parser.add_argument("--cell_meta_path", type=str, default=f"{REPO_ROOT}/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952.celltypes.tsv")
+  parser.add_argument("--sample_meta_path", type=str, default=f"{REPO_ROOT}/work/cd/45e7da9ad5fd22d22a1cd08a7aae5a/GSE124952_sample_meta.tsv")
+  parser.add_argument('--gene_mapping', type=str, default=f"{REPO_ROOT}/meta/gemma_genes.tsv", help='Path to the gene mapping file')  
   parser.add_argument("--study_name", type=str, default="GSE124952", help="Name of the study for output files")
   if __name__ == "__main__":
     known_args, _ = parser.parse_known_args()

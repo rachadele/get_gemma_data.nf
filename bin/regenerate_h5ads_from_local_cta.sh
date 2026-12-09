@@ -18,9 +18,11 @@ if [ -z "$outdir" ] || [ ${#studies[@]} -eq 0 ]; then
     exit 1
 fi
 
-gene_map=/space/grp/rschwartz/rschwartz/get_gemma_data.nf/meta/gemma_genes.tsv
-py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
-script=/space/grp/rschwartz/rschwartz/get_gemma_data.nf/bin/process_query_samples.py
+repo=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
+source "$repo/config/load_paths.sh"
+gene_map=$repo/meta/gemma_genes.tsv
+py=$CONDA_ENVS/scanpyenv/bin/python
+script=$repo/bin/process_query_samples.py
 work_dir=$(mktemp -d)
 log="$outdir/regenerate_h5ads.log"
 > "$log"
