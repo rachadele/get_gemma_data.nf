@@ -13,7 +13,6 @@ new_hsap.txt
 hsap_mmus_forebrain_small_samples/
 nairuz_data.txt
 nairuz_data/
-study_lists/study_names_human.txt
 to_removepsychEncode psychEncode_author psychEncode.txt
 psychEncode**
 SEA-AD/
@@ -21,3 +20,21 @@ study_names_mouse.txt_author_true_process_samples_true
 psychEncode_author.txt*
 Ling-2024
 all_homo_sapiens_samples/
+
+# Per-sample and per-run outputs (never tracked; released on Zenodo only)
+meta/*
+!meta/gemma_genes.tsv
+metadata/
+metadata_standardized/
+*_sample_meta*.tsv
+*_sample_meta*.tsv.gz
+results/
+run/
+run_logs/
+mex/
+h5ad/
+cell_type_assignments/
+small_samples/
+unique_cells/
+*_author_*_process_samples_*/
+*_backup_*/
