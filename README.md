@@ -18,7 +18,7 @@ Add `-profile conda,test` for a small end-to-end test on one mouse study (GSE231
 
 ## Sample metadata
 
-This repository holds no sample metadata and no per-sample outputs; `.gitignore` excludes them. To obtain the metadata, follow METADATA.md at https://github.com/rachadele/sc-manuscript/blob/v1.0.0/METADATA.md.
+This repository holds no sample metadata and no per-sample outputs; `.gitignore` excludes them. To obtain the metadata, follow METADATA.md at METADATA.md in the Zenodo data record (https://doi.org/10.5281/zenodo.25254640).
 
 ## Gemma credentials
 
@@ -39,3 +39,6 @@ The annotation pipeline, PavlidisLab/sc-annotation-pipeline (Apache-2.0, release
 ## License and citation
 
 We release this code under the MIT License (`LICENSE`). Cite it with `CITATION.cff`.
+
+## Citation
+Each GitHub release of this repository is archived on Zenodo with a DOI (see the Zenodo badge or search Zenodo for the repository name); cite the release you used and the manuscript "Large-scale reference-guided cell type re-annotation of single-cell brain data" (Schwartz, Poirier-Morency and Pavlidis). The tables behind the figures and the sample metadata are in the Zenodo data record https://doi.org/10.5281/zenodo.25254640.

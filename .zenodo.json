@@ -1,0 +1,55 @@
+{
+  "title": "get_gemma_data.nf: fetch single-cell data and sample metadata from Gemma",
+  "upload_type": "software",
+  "description": "Nextflow workflow that downloaded single-cell query data and per-sample metadata from the Gemma REST API; the sample-metadata source for the manuscript analyses.",
+  "creators": [
+    {
+      "name": "Schwartz, Rachel",
+      "affiliation": "Bioinformatics Graduate Program, University of British Columbia"
+    },
+    {
+      "name": "Poirier-Morency, Guillaume",
+      "affiliation": "Michael Smith Laboratories, University of British Columbia"
+    },
+    {
+      "name": "Pavlidis, Paul",
+      "affiliation": "Michael Smith Laboratories and Department of Psychiatry, University of British Columbia"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "single-cell RNA-seq",
+    "cell type annotation",
+    "benchmark",
+    "brain",
+    "Gemma"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rachadele/annotation-benchmark",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rachadele/cell_annotation_summary.nf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rachadele/benchmark-post-hoc",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/rachadele/psychENCODE-reanalysis",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/PavlidisLab/sc-annotation-pipeline/releases/tag/v2.2.0",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Code as used in the manuscript 'Large-scale reference-guided cell type re-annotation of single-cell brain data' (Schwartz, Poirier-Morency and Pavlidis). Sample metadata are not stored in the repository; see METADATA.md and REPRODUCE.md in the Zenodo data record."
+}
